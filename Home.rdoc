@@ -1,6 +1,6 @@
-((*Welcome to the Python Lab 1 wiki!*))
+Welcome to the Python Lab 1 wiki!
 
-((*Team:2*))
+Team:2
 1. Geetanjali Makineni, Class ID - 13
 2. Akhil Teja Kanugolu, Class ID - 11
 
@@ -11,7 +11,8 @@ The main objective of this assignment is to make one familiar about the basic co
 
 1)Given a collection of integers that might contain duplicates, nums, return all possible subsets. Do not include null subset.
 
-`def sublist(inp_list):
+(({#Calling Sublist function
+def sublist(inp_list):
     list1=[]
     n=len(inp_list)
     for i in range(2**n):
@@ -25,4 +26,4 @@ The main objective of this assignment is to make one familiar about the basic co
     
 #Give Input list
 input_list=[1,2,2]
-print(sublist(input_list))`
+print(sublist(input_list))}))
