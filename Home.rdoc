@@ -1,13 +1,14 @@
-****Welcome to the Python Lab 1 wiki!****
+((*Welcome to the Python Lab 1 wiki!*))
 
-**Team:2**
+((*Team:2*))
 1. Geetanjali Makineni, Class ID - 13
 2. Akhil Teja Kanugolu, Class ID - 11
 
-Objective:
+**Objective:**
 The main objective of this assignment is to make one familiar about the basic concepts like Lists, Dictionaries, Web scraping, Multiple inheritance, Data Analysis using KNN , Multiple Linear Regression
 
-Task1:
+**Task1**:
+
 1)Given a collection of integers that might contain duplicates, nums, return all possible subsets. Do not include null subset.
 
 `def sublist(inp_list):
