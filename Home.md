@@ -11,7 +11,8 @@ The main objective of this assignment is to make one familiar about the basic co
 
 1)Given a collection of integers that might contain duplicates, nums, return all possible subsets. Do not include null subset.
 
-(({#Calling Sublist function
+```
+#Calling Sublist function
 def sublist(inp_list):
     list1=[]
     n=len(inp_list)
@@ -26,4 +27,5 @@ def sublist(inp_list):
     
 #Give Input list
 input_list=[1,2,2]
-print(sublist(input_list))}))
+print(sublist(input_list))
+```
