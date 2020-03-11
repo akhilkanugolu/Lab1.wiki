@@ -7,6 +7,8 @@ Team:2
 **Objective:**
 The main objective of this assignment is to make one familiar about the basic concepts like Lists, Dictionaries, Web scraping, Multiple inheritance, Data Analysis using KNN , Multiple Linear Regression
 
+Video Link:https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=d7b583f5-23b9-4d54-a4c0-ab7b0018499f
+
 **Task1**:
 
 1)Given a collection of integers that might contain duplicates, nums, return all possible subsets. Do not include null subset.
