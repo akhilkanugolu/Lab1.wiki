@@ -31,3 +31,5 @@ def sublist(inp_list):
 input_list=[1,2,2]
 print(sublist(input_list))
 ```
+Output:
+![](https://github.com/akhilkanugolu/Lab1/blob/master/q1.png)
