@@ -191,8 +191,9 @@ fac1.getreturndate()
 
 ```
 Output:
-https://github.com/akhilkanugolu/Lab1/blob/master/q3.1.png
-https://github.com/akhilkanugolu/Lab1/blob/master/q3.2.png
-https://github.com/akhilkanugolu/Lab1/blob/master/q3.3.png
-https://github.com/akhilkanugolu/Lab1/blob/master/q3.4.png
-https://github.com/akhilkanugolu/Lab1/blob/master/q3.5.png
+![](https://github.com/akhilkanugolu/Lab1/blob/master/q3.1.png)
+![](https://github.com/akhilkanugolu/Lab1/blob/master/q3.2.png)
+![](https://github.com/akhilkanugolu/Lab1/blob/master/q3.3.png)
+![](https://github.com/akhilkanugolu/Lab1/blob/master/q3.4.png)
+![](https://github.com/akhilkanugolu/Lab1/blob/master/q3.5.png)
+
