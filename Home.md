@@ -375,6 +375,7 @@ plt.show()
 ```
 
 Output:
+
 ![](https://github.com/akhilkanugolu/Lab1/blob/master/q6.1.png)
 ![](https://github.com/akhilkanugolu/Lab1/blob/master/q6.2.png)
 ![](https://github.com/akhilkanugolu/Lab1/blob/master/q6.3.png)
@@ -459,6 +460,7 @@ print("\n#################### Concatation of Sentences ######################\n"
 ```
 
 Output:
+
 ![](https://github.com/akhilkanugolu/Lab1/blob/master/q7.1.png)
 ![](https://github.com/akhilkanugolu/Lab1/blob/master/q7.2.png)
 ![](https://github.com/akhilkanugolu/Lab1/blob/master/q7.3.png)
@@ -530,6 +532,7 @@ print ('RMSE is: \n', mean_squared_error(y_test, y_pred))
 ```
 
 Output:
+
 ![](https://github.com/akhilkanugolu/Lab1/blob/master/q8.1.png)
 ![](https://github.com/akhilkanugolu/Lab1/blob/master/q8.2.png)
 ![](https://github.com/akhilkanugolu/Lab1/blob/master/q8.3.png)
