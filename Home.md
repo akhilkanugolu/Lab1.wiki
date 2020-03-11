@@ -197,3 +197,5 @@ Output:
 ![](https://github.com/akhilkanugolu/Lab1/blob/master/q3.4.png)
 ![](https://github.com/akhilkanugolu/Lab1/blob/master/q3.5.png)
 
+4)Go to https://catalog.umkc.edu/course-offerings/graduate/comp-sci/and fetch the course name and overview of course.Hint:Use BeautifulSoup package.
+
