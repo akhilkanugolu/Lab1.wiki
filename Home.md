@@ -52,3 +52,5 @@ for key, value in sorted(dict3.items(), key=lambda item: item[1]):
     print("%s: %s" % (key, value))
 ```
 Output:
+
+3)Python Program for Library Management System(eg: Student, Book, Faculty, Department etc.)(Use class, Inheritance, Method Overriding concepts)
